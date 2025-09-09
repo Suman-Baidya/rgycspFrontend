@@ -1,0 +1,11 @@
+.heroBottomCards .card{
+    background: #000014;
+  background: linear-gradient(
+    0deg,
+    rgba(0, 0, 20, 1) 0%,
+    rgba(0, 0, 153, 1) 83%
+  );
+  color: white;
+  box-shadow: 0 0 10px #000000;
+  border: #000000;
+}

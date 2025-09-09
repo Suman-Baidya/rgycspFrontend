@@ -1,0 +1,153 @@
+{
+  "images": {
+    "logo": "https://i.postimg.cc/xdKSK3YY/logo.webp",
+    "spgtLogo": "https://i.postimg.cc/K8nySDWV/spgtLogo.webp",
+    "heroBanner": "https://i.postimg.cc/1zs19Nhz/hero-Banner.webp",
+    "aboutImage": "https://i.postimg.cc/NfYmjhvs/aboutImg.webp",
+    "onlineEducationImage": "https://i.postimg.cc/T2S7h3YV/online-Edu-Img.webp",
+    "maleAvatar-1": "https://www.headshotpro.com/avatar-results/random-1.webp",
+    "femaleAvatar-1": "https://www.lalogitude.org/wp-content/uploads/2019/12/Lola_jeunes.gif",
+    "femaleAvatar-2": "https://img.freepik.com/premium-vector/professional-businesswoman-avatar-icon-flat-vector-isolated-white-background_1120563-20454.jpg"
+  },
+  "logoUrl": "/images/logo.png",
+  "email": "rgycspbira@gmail.com",
+  "phone": "+91 89276 84171",
+  "whatsapp": "+91 89276 84171",
+  "address": "Bira, Near 1no Platform, 24 pgs(N), WB",
+  "navLinks": [
+    { "label": "Home", "path": "/" },
+    { "label": "About", "path": "/about" },
+    { "label": "Students", "path": "/students" },
+    { "label": "Courses", "path": "/courses" },
+    { "label": "Gallery", "path": "/gallery" },
+    { "label": "Job Portal", "path": "/job-portal" },
+    { "label": "Contact", "path": "/contact" }
+  ],
+  "socialLinks": [
+    {
+      "name": "Facebook",
+      "url": "https://facebook.com/yourprofile",
+      "icon": "FaFacebook"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://youtube.com/yourchannel",
+      "icon": "FaYoutube"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://twitter.com/yourprofile",
+      "icon": "FaTwitter"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/yourprofile",
+      "icon": "FaLinkedin"
+    }
+  ],
+  "galeryImages": [
+    "https://i.postimg.cc/qMyBbd1Q/1.webp",
+    "https://i.postimg.cc/bYGwnnb7/5.webp",
+    "https://i.postimg.cc/NjtsZPVt/2.webp",
+    "https://i.postimg.cc/4ddjrzss/6.webp",
+    "https://i.postimg.cc/J7945h5G/3.webp",
+    "https://i.postimg.cc/QtyvsHd5/7.webp",
+    "https://i.postimg.cc/4nCM7qtx/4.webp",
+    "https://i.postimg.cc/90wKfCDk/8.webp"
+  ],
+  "footerQuickLinks": [
+    { "label": "Id Verification", "path": "#" },
+    { "label": "Result Verification", "path": "#" },
+    { "label": "Certificate Verification", "path": "#" },
+    { "label": "Centre Login", "path": "#" },
+    { "label": "Online Exam", "path": "#" },
+    { "label": "Job Portal", "path": "#" },
+    { "label": "Bank Account", "path": "#" },
+    { "label": "Our Courses", "path": "/courses" },
+    { "label": "Online Frienchises", "path": "#" },
+    { "label": "Download", "path": "#" }
+   
+  ],
+  "allCourses": [
+    {
+      "id": 1,
+      "title": "Web Development",
+      "image": "https://i.postimg.cc/g20FGVKw/webDev.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    },
+    {
+      "id": 1,
+      "title": "Graphics Design",
+      "image": "https://i.postimg.cc/sDsCNdQ4/graphics-Design.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    },
+    {
+      "id": 1,
+      "title": "Digital Marketing",
+      "image": "https://i.postimg.cc/7ZQvh5BK/digital-Marketing.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    },
+    {
+      "id": 1,
+      "title": "Diploma",
+      "image": "https://i.postimg.cc/ZKHzk76t/diploma.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    },
+    {
+      "id": 1,
+      "title": "Diploma",
+      "image": "https://i.postimg.cc/ZKHzk76t/diploma.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    },
+    {
+      "id": 1,
+      "title": "Web Development",
+      "image": "https://i.postimg.cc/g20FGVKw/webDev.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    },
+    {
+      "id": 1,
+      "title": "Graphics Design",
+      "image": "https://i.postimg.cc/sDsCNdQ4/graphics-Design.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    },
+    {
+      "id": 1,
+      "title": "Digital Marketing",
+      "image": "https://i.postimg.cc/7ZQvh5BK/digital-Marketing.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    },
+    {
+      "id": 1,
+      "title": "Diploma",
+      "image": "https://i.postimg.cc/ZKHzk76t/diploma.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    },
+    {
+      "id": 1,
+      "title": "Diploma",
+      "image": "https://i.postimg.cc/ZKHzk76t/diploma.webp",
+      "duration": "6 months",
+      "price": "Rs. 10000",
+      "description": "Learn the latest web development technologies and build modern web applications."
+    }
+  ]
+}
